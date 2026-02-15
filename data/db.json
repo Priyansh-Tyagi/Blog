@@ -1,0 +1,18 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "First Blog Post",
+      "body": "This is the content of the first blog post.",
+      "author": "John Doe",
+      "date": "2024-06-01"
+    },
+    {
+      "id": "2",
+      "title": "Second Blog Post",
+      "body": "This is the content of the second blog post.",
+      "author": "Jane Smith",
+      "date": "2024-06-02"
+    }
+  ]
+}
